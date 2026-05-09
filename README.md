@@ -22,7 +22,7 @@ Currency Converter — это GUI-приложение на Python для кон
 - Git
 
 Пример:
-500 RUB - 6,71 USD
+500 RUB - 6,71 USD | 
 100 USD - 84,92 EUR
 
 Как получить свой API-ключ для работы приложения
